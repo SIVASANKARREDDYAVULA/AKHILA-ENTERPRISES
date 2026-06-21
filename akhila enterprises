@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Akhila Enterprises | Chemicals, Consumables, Instruments & Services</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+:root{
+    --primary:#0B2D63;
+    --secondary:#D4A437;
+    --light:#f8f9fa;
+    --white:#ffffff;
+    --dark:#1f2937;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    overflow-x:hidden;
+}
+
+.top-bar{
+    background:var(--primary);
+    color:white;
+    padding:8px 0;
+    font-size:14px;
+}
+
+.navbar{
+    background:white;
+    box-shadow:0 2px 15px rgba(0,0,0,.08);
+}
+
+.logo{
+    height:70px;
+}
+
+.navbar-nav .nav-link{
+    color:var(--primary);
+    font-weight:600;
+    margin-left:15px;
+}
+
+.hero{
+    min-height:90vh;
+    background:
+    linear-gradient(rgba(11,45,99,.85),
+    rgba(11,45,99,.85)),
+    url('https://images.unsplash.com/photo-1532187643603-ba119ca4109e?q=80&w=1600');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    color:white;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:60px;
+    font-weight:800;
+}
+
+.hero p{
+    font-size:20px;
+    margin:20px 0;
+}
+
+.btn-custom{
+    background:var(--secondary);
+    color:white;
+    padding:12px 30px;
+    border:none;
+    font-weight:600;
+    border-radius:5px;
+    text-decoration:none;
+}
+
+.section-title{
+    color:var(--primary);
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+.about{
+    padding:80px 0;
+}
+
+.products{
+    background:#f4f7fb;
+    padding:80px 0;
+}
+
+.product-card{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    height:100%;
+    transition:.3s;
+}
+
+.product-card:hover{
+    transform:translateY(-10px);
+}
+
+.product-card h4{
+    color:var(--primary);
+}
+
+.why-us{
+    padding:80px 0;
+}
+
+.feature-box{
+    text-align:center;
+    padding:20px;
+}
+
+.feature-box h5{
+    color:var(--primary);
+}
+
+.contact{
+    background:#f4f7fb;
+    padding:80px 0;
+}
+
+.form-control{
+    padding:12px;
+}
+
+.footer{
+    background:var(--primary);
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+.whatsapp{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    background:#25D366;
+    color:white;
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:30px;
+    text-decoration:none;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:38px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+.logo{
+height:55px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+
+<div class="top-bar">
+<div class="container d-flex justify-content-between flex-wrap">
+<div>📞 +91 8317656861</div>
+<div>✉ akhilaenterprises3@gmail.com</div>
+</div>
+</div>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg sticky-top">
+<div class="container">
+
+<a class="navbar-brand" href="#">
+<img src="akhilalogo.png.jpeg" class="logo" alt="Akhila Enterprises">
+</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+<li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+<li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+<li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+</ul>
+</div>
+
+</div>
+</nav>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+<div class="container">
+
+<img src="ahkilalogo.png.jpeg" width="180" class="mb-4">
+
+<h1>AKHILA ENTERPRISES</h1>
+
+<p>
+Trusted Supplier of Laboratory Chemicals,
+Consumables, Scientific Instruments &
+Technical Services
+</p>
+
+<a href="#contact" class="btn-custom">
+Get Quote
+</a>
+
+</div>
+</section>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+<div class="container">
+
+<div class="row align-items-center">
+
+<div class="col-lg-6">
+
+<h2 class="section-title">
+About Akhila Enterprises
+</h2>
+
+<p>
+Akhila Enterprises is a trusted supplier of laboratory chemicals,
+consumables, scientific instruments, and technical services.
+</p>
+
+<p>
+We serve research laboratories, educational institutions,
+pharmaceutical industries, hospitals, and manufacturing companies
+with quality products and dependable support.
+</p>
+
+<p>
+Our goal is to provide reliable scientific solutions that help
+customers achieve accurate results and operational excellence.
+</p>
+
+</div>
+
+<div class="col-lg-6 text-center">
+
+<img src="akhilalogo.png.jpeg" width="350" class="img-fluid">
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PRODUCTS -->
+
+<section class="products" id="products">
+
+<div class="container">
+
+<h2 class="section-title text-center mb-5">
+Our Products
+</h2>
+
+<div class="row g-4">
+
+<div class="col-md-3">
+<div class="product-card">
+<h4>Chemicals</h4>
+<ul>
+<li>Laboratory Chemicals</li>
+<li>Analytical Reagents</li>
+<li>Industrial Chemicals</li>
+<li>Research Chemicals</li>
+</ul>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="product-card">
+<h4>Consumables</h4>
+<ul>
+<li>Pipette Tips</li>
+<li>Filter Papers</li>
+<li>Sample Tubes</li>
+<li>Lab Consumables</li>
+</ul>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="product-card">
+<h4>Instruments</h4>
+<ul>
+<li>pH Meter</li>
+<li>Balances</li>
+<li>Lab Equipment</li>
+<li>Scientific Instruments</li>
+</ul>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="product-card">
+<h4>Services</h4>
+<ul>
+<li>Installation</li>
+<li>Calibration</li>
+<li>Maintenance</li>
+<li>Technical Support</li>
+</ul>
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- WHY US -->
+
+<section class="why-us" id="services">
+
+<div class="container">
+
+<h2 class="section-title text-center">
+Why Choose Us
+</h2>
+
+<div class="row mt-5">
+
+<div class="col-md-4">
+<div class="feature-box">
+<h5>✔ Quality Products</h5>
+<p>Reliable and certified laboratory products.</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="feature-box">
+<h5>✔ Competitive Pricing</h5>
+<p>Affordable solutions without compromising quality.</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="feature-box">
+<h5>✔ Fast Delivery</h5>
+<p>Timely supply across customer locations.</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="feature-box">
+<h5>✔ Technical Support</h5>
+<p>Professional service and guidance.</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="feature-box">
+<h5>✔ Trusted Supplier</h5>
+<p>Long-term customer satisfaction.</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="feature-box">
+<h5>✔ Complete Solutions</h5>
+<p>Chemicals, consumables, instruments and services.</p>
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+<div class="container">
+
+<h2 class="section-title text-center">
+Request a Quotation
+</h2>
+
+<div class="row mt-5">
+
+<div class="col-lg-6">
+
+<form>
+
+<input type="text" class="form-control mb-3" placeholder="Your Name">
+
+<input type="text" class="form-control mb-3" placeholder="Mobile Number">
+
+<input type="email" class="form-control mb-3" placeholder="Email Address">
+
+<input type="text" class="form-control mb-3" placeholder="Product Requirement">
+
+<textarea rows="5" class="form-control mb-3" placeholder="Message"></textarea>
+
+<button class="btn btn-warning px-4">
+Submit Inquiry
+</button>
+
+</form>
+
+</div>
+
+<div class="col-lg-6">
+
+<h4 style="color:#0B2D63;">Contact Information</h4>
+
+<p><strong>Company:</strong> Akhila Enterprises</p>
+
+<p><strong>Address:</strong> Ashraya-9, Ahmedabad</p>
+
+<p><strong>WhatsApp:</strong> +91 8317656861</p>
+
+<p><strong>Email:</strong> akhilaenterprises3@gmail.com</p>
+
+<p><strong>Products:</strong> Chemicals, Consumables, Instruments & Services</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+<h4>AKHILA ENTERPRISES</h4>
+
+<p>
+Laboratory Chemicals | Consumables |
+Scientific Instruments | Services
+</p>
+
+<p>
+© 2026 Akhila Enterprises. All Rights Reserved.
+</p>
+
+</footer>
+
+<!-- WHATSAPP -->
+
+<a
+href="https://wa.me/918317656861"
+class="whatsapp"
+target="_blank">
+💬
+</a>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
